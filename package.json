@@ -1,0 +1,17 @@
+{
+  "name": "auth-project",
+  "version": "1.0.0",
+  "description": "Simple authentication system with login history (Node.js)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "backend",
+    "authentication",
+    "login"
+  ],
+  "author": "Ardhika",
+  "license": "MIT"
+}
